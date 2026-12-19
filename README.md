@@ -1,8 +1,6 @@
-# private-pki-secure-certificate-management
-Private two-tier PKI with HTTPS, mutual TLS and certificate revocation on three VMs, built for a fictional diagnostic company.
 # Private PKI and Secure Certificate Management
 
-A small lab project: a private two-tier PKI (Root CA and Issuing CA) with an HTTPS portal that requires client certificates (mutual TLS) and certificate revocation with a CRL. Built on three virtual machines for a fictional diagnostic company, Dhrubotara Diagnostics Ltd. Only synthetic data is used. This is a lab demo, not a production system.
+A small cybersec course project: a private two-tier PKI (Root CA and Issuing CA) with an HTTPS portal that requires client certificates (mutual TLS) and certificate revocation with a CRL. Built on three virtual machines for a fictional diagnostic company, Dhrubotara Diagnostics Ltd. Only synthetic data is used. This is a lab demo, not a production system.
 
 ## Lab setup
 
